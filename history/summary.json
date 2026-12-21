@@ -12,7 +12,7 @@
     "uptimeYear": "99.98%",
     "time": 193,
     "timeDay": 226,
-    "timeWeek": 223,
+    "timeWeek": 222,
     "timeMonth": 188,
     "timeYear": 185,
     "dailyMinutesDown": {
@@ -24,15 +24,15 @@
     "url": "https://www.lg-imports.be",
     "icon": "https://icons.duckduckgo.com/ip3/www.lg-imports.be.ico",
     "slug": "lg-imports",
-    "status": "up",
+    "status": "down",
     "uptime": "99.28%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "99.83%",
     "uptimeMonth": "99.96%",
     "uptimeYear": "99.28%",
     "time": 1302,
     "timeDay": 1390,
-    "timeWeek": 1659,
+    "timeWeek": 1597,
     "timeMonth": 1653,
     "timeYear": 1167,
     "dailyMinutesDown": {
@@ -41,7 +41,8 @@
       "2026-11-15": 1010,
       "2026-11-14": 1440,
       "2026-11-13": 487,
-      "2026-12-16": 17
+      "2026-12-16": 17,
+      "2026-12-21": 0
     }
   },
   {
@@ -57,7 +58,7 @@
     "uptimeYear": "99.83%",
     "time": 741,
     "timeDay": 837,
-    "timeWeek": 800,
+    "timeWeek": 788,
     "timeMonth": 731,
     "timeYear": 741,
     "dailyMinutesDown": {
